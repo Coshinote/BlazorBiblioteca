@@ -1,0 +1,11 @@
+C:\Users\rohir\source\repos\BlazorBiblioteca.Shared\bin\Debug\net8.0\BlazorBiblioteca.Shared.deps.json
+C:\Users\rohir\source\repos\BlazorBiblioteca.Shared\bin\Debug\net8.0\BlazorBiblioteca.Shared.dll
+C:\Users\rohir\source\repos\BlazorBiblioteca.Shared\bin\Debug\net8.0\BlazorBiblioteca.Shared.pdb
+C:\Users\rohir\source\repos\BlazorBiblioteca.Shared\obj\Debug\net8.0\BlazorBiblioteca.Shared.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\rohir\source\repos\BlazorBiblioteca.Shared\obj\Debug\net8.0\BlazorBiblioteca.Shared.AssemblyInfoInputs.cache
+C:\Users\rohir\source\repos\BlazorBiblioteca.Shared\obj\Debug\net8.0\BlazorBiblioteca.Shared.AssemblyInfo.cs
+C:\Users\rohir\source\repos\BlazorBiblioteca.Shared\obj\Debug\net8.0\BlazorBiblioteca.Shared.csproj.CoreCompileInputs.cache
+C:\Users\rohir\source\repos\BlazorBiblioteca.Shared\obj\Debug\net8.0\BlazorBiblioteca.Shared.dll
+C:\Users\rohir\source\repos\BlazorBiblioteca.Shared\obj\Debug\net8.0\refint\BlazorBiblioteca.Shared.dll
+C:\Users\rohir\source\repos\BlazorBiblioteca.Shared\obj\Debug\net8.0\BlazorBiblioteca.Shared.pdb
+C:\Users\rohir\source\repos\BlazorBiblioteca.Shared\obj\Debug\net8.0\ref\BlazorBiblioteca.Shared.dll
